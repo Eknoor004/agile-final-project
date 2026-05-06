@@ -1,6 +1,6 @@
 # Agile Final Project (IBM)
 
-This repository recreates the final project workflow for the IBM course **Introduction to Agile Development and Scrum**.
+This repository creates the final project workflow for the IBM course **Introduction to Agile Development and Scrum**.
 
 The deliverables are project-management artifacts:
 
